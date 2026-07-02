@@ -1,0 +1,6 @@
+@RealStateApi_HostAddress = https://localhost:7142
+
+GET {{RealStateApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

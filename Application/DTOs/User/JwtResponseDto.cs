@@ -1,0 +1,8 @@
+﻿namespace RealState.Core.Application.DTOs.User
+{
+    public class JwtResponseDto
+    {
+        public bool HasError { get; set; }
+        public required string Error { get; set; }
+    }
+}
